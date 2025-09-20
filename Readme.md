@@ -6,8 +6,8 @@ This project was created as part of a Bootstrap 5 internship task focusing on ex
 
 ## 🚀 Live Demo
 
-**Live URL**: [Project will be deployed to GitHub Pages or Netlify]
-**GitHub Repository**: [Repository URL will be provided]
+**Live URL**: https://internshiptaskjamstack.netlify.app/
+**GitHub Repository**: https://github.com/YashwanthNagamalla/Intership_task
 
 ## 📁 Project Structure
 
@@ -256,5 +256,6 @@ For questions about this project or future collaboration opportunities:
 
 ---
 
-*This project demonstrates proficiency in Bootstrap 5, responsive web design, and modern development practices. It showcases the ability to create professional, production-ready websites using contemporary web technologies.*#   I n t e r s h i p _ t a s k  
+*This project demonstrates proficiency in Bootstrap 5, responsive web design, and modern development practices. It showcases the ability to create professional, production-ready websites using contemporary web technologies.*#   I n t e r s h i p _ t a s k 
+ 
  
