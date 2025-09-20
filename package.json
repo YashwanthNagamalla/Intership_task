@@ -1,0 +1,23 @@
+{
+  "name": "bootstrap5-internship-project",
+  "version": "1.0.0",
+  "description": "Bootstrap 5 Internship Task - Modern Responsive Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server . -p 3000 -o",
+    "dev": "http-server . -p 3000 -o",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  },
+  "keywords": [
+    "bootstrap",
+    "html",
+    "css",
+    "responsive",
+    "internship"
+  ],
+  "author": "",
+  "license": "MIT"
+}
